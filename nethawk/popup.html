@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NetHawk</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <h1>NetHawk</h1>
+        <span class="badge">OSINT Tool</span>
+      </header>
+
+      <section class="card">
+        <p class="label">Seçilen Veri</p>
+        <p id="selectedValue" class="value">Henüz tarama yapılmadı.</p>
+      </section>
+
+      <section class="card">
+        <p class="label">Tespit Edilen Tür</p>
+        <p id="detectedType" class="type type-unknown">Bilinmiyor</p>
+      </section>
+
+      <section class="card">
+        <p class="label">Hızlı OSINT Kaynakları</p>
+        <div id="actions" class="actions"></div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

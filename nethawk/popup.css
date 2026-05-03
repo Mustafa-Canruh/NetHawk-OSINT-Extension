@@ -1,0 +1,124 @@
+:root {
+    color-scheme: dark;
+    --bg: #050505;
+    --panel: #101010;
+    --text: #d3ffd3;
+    --muted: #7ca07c;
+    --accent: #00ff6a;
+    --accent-soft: rgba(0, 255, 106, 0.18);
+    --danger: #ff5f5f;
+    --border: #1f3f1f;
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    min-width: 360px;
+    background: radial-gradient(circle at top, #0d1b0d, var(--bg) 52%);
+    color: var(--text);
+    font-family: Consolas, "Fira Code", "Source Code Pro", monospace;
+  }
+  
+  .popup {
+    padding: 14px;
+  }
+  
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  
+  .header h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+  }
+  
+  .badge {
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    padding: 2px 8px;
+    font-size: 11px;
+    border-radius: 2px;
+  }
+  
+  .card {
+    margin-bottom: 10px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 10px;
+  }
+  
+  .label {
+    margin: 0 0 8px;
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  
+  .value {
+    margin: 0;
+    word-break: break-all;
+    line-height: 1.4;
+  }
+  
+  .type {
+    margin: 0;
+    display: inline-block;
+    border-radius: 2px;
+    border: 1px solid var(--border);
+    background: #0f1510;
+    padding: 2px 8px;
+    text-transform: uppercase;
+    font-size: 13px;
+  }
+  
+  .type-ip,
+  .type-domain,
+  .type-hash-md5,
+  .type-hash-sha1,
+  .type-hash-sha256 {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  
+  .type-unknown {
+    color: var(--danger);
+    border-color: #502525;
+  }
+  
+  .actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  
+  .action-btn {
+    border: 1px solid var(--accent);
+    background: var(--accent-soft);
+    color: var(--text);
+    border-radius: 2px;
+    cursor: pointer;
+    padding: 8px 10px;
+    font-size: 13px;
+    text-align: left;
+    font-family: inherit;
+  }
+  
+  .action-btn:hover {
+    filter: brightness(1.2);
+  }
+  
+  .empty {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12px;
+  }
